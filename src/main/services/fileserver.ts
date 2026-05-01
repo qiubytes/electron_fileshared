@@ -1,5 +1,5 @@
 import express, { Express } from 'express';
-import path from 'path';
+ 
 //import serveIndex from 'serve-index';
 import fsbrowse from 'fsbrowse';
 
